@@ -15,3 +15,32 @@ There are 8 skills in the game
 * Level 15: Gold sword
 * Level 20: Diamond sword
 * Level 30: Netherite sword
+
+# Fishing
+## Leveling
+Fishing is leveled simply by caching fish using a fishing rod.
+
+## Mechanics
+Whenever a player catches a fish, we add a random weight to the fish. The higher the player's fishing level, the higher the weight will be.
+
+# Woodcutting
+## Training
+Woodcutting is trained by destroying any of the log blocks. The more rare the log is, the more xp destroying it gives.
+
+## Unlocks 
+* Level 5: Stone axe
+* Level 10: Iron axe
+* Level 15: Gold axe
+* Level 20: Diamond axe
+* Level 30: Netherite axe
+
+# Woodcutting
+## Training
+Excavation is leveled by destroying blocks that are meant to be destroyed using a spade, for example: sand, dirt gravel etc. 
+
+## Unlocks 
+* Level 5: Stone spade
+* Level 10: Iron spade
+* Level 15: Gold spade
+* Level 20: Diamond spade
+* Level 30: Netherite spade
