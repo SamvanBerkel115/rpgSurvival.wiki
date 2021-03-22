@@ -29,22 +29,22 @@ Whenever a player catches a fish, we add a random weight to the fish. The higher
 
 ***
 
-# Woodcutting
+# Excavation
 ## Training
 Woodcutting is trained by destroying any of the log blocks. The more rare the log is, the more xp destroying it gives.
 
 ## Unlocks 
-* Level 5: Stone axe
-* Level 10: Iron axe
-* Level 15: Gold axe
-* Level 20: Diamond axe
-* Level 30: Netherite axe
+* Level 5: Stone spade
+* Level 10: Iron spade
+* Level 15: Gold spade
+* Level 20: Diamond spade
+* Level 30: Netherite spade
 
 ***
 
 # Woodcutting
 ## Training
-Excavation is leveled by destroying blocks that are meant to be destroyed using a spade, for example: sand, dirt gravel etc. 
+Woodcutting is trained by destroying any of the log blocks. The more rare the log is, the more xp destroying it gives.
 
 ## Mechanics
 Whenever a player destroys a log block that is part of a tree, there is a random chance that the entire tree falls down. This chance increases as the player's woodcutting level increases. To prevent this from occuring when a player destroys a log that he has placed himself, there is an algorithm in place to check if a log is part of a tree. The algorithm works as follows:
@@ -62,8 +62,8 @@ else
 ```
 
 ## Unlocks 
-* Level 5: Stone spade
-* Level 10: Iron spade
-* Level 15: Gold spade
-* Level 20: Diamond spade
-* Level 30: Netherite spade
+* Level 5: Stone axe
+* Level 10: Iron axe
+* Level 15: Gold axe
+* Level 20: Diamond axe
+* Level 30: Netherite axe
