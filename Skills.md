@@ -8,6 +8,12 @@ There are 8 skills in the game
 * Mining:
 * Woodcutting:
 
+
+
+
+
+
+
 # Combat
 ## Unlocks
 * Level 5: Stone sword
@@ -15,6 +21,11 @@ There are 8 skills in the game
 * Level 15: Gold sword
 * Level 20: Diamond sword
 * Level 30: Netherite sword
+
+
+
+
+
 
 # Fishing
 ## Leveling
@@ -33,6 +44,12 @@ Woodcutting is trained by destroying any of the log blocks. The more rare the lo
 * Level 15: Gold axe
 * Level 20: Diamond axe
 * Level 30: Netherite axe
+
+
+
+
+
+
 
 # Woodcutting
 ## Training
