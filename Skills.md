@@ -13,6 +13,8 @@ There are 8 skills in the game
 
 
 
+***
+
 
 # Combat
 ## Unlocks
