@@ -8,13 +8,7 @@ There are 8 skills in the game
 * Mining:
 * Woodcutting:
 
-
-
-
-
-
 ***
-
 
 # Combat
 ## Unlocks
@@ -24,10 +18,7 @@ There are 8 skills in the game
 * Level 20: Diamond sword
 * Level 30: Netherite sword
 
-
-
-
-
+***
 
 # Fishing
 ## Leveling
@@ -35,6 +26,8 @@ Fishing is leveled simply by caching fish using a fishing rod.
 
 ## Mechanics
 Whenever a player catches a fish, we add a random weight to the fish. The higher the player's fishing level, the higher the weight will be.
+
+***
 
 # Woodcutting
 ## Training
@@ -47,15 +40,26 @@ Woodcutting is trained by destroying any of the log blocks. The more rare the lo
 * Level 20: Diamond axe
 * Level 30: Netherite axe
 
-
-
-
-
-
+***
 
 # Woodcutting
 ## Training
 Excavation is leveled by destroying blocks that are meant to be destroyed using a spade, for example: sand, dirt gravel etc. 
+
+## Mechanics
+Whenever a player destroys a log block that is part of a tree, there is a random chance that the entire tree falls down. This chance increases as the player's woodcutting level increases. To prevent this from occuring when a player destroys a log that he has placed himself, there is an algorithm in place to check if a log is part of a tree. The algorithm works as follows:
+
+`
+currentBlock = destroyedBlock
+
+while currentBlock.type == 'log'
+   currentBlock = block above currentBlock
+
+if currentblock.type == leaf
+  return true
+else
+  return false
+`
 
 ## Unlocks 
 * Level 5: Stone spade
