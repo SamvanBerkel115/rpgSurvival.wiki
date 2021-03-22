@@ -49,7 +49,7 @@ Excavation is leveled by destroying blocks that are meant to be destroyed using 
 ## Mechanics
 Whenever a player destroys a log block that is part of a tree, there is a random chance that the entire tree falls down. This chance increases as the player's woodcutting level increases. To prevent this from occuring when a player destroys a log that he has placed himself, there is an algorithm in place to check if a log is part of a tree. The algorithm works as follows:
 
-`
+```
 currentBlock = destroyedBlock
 
 while currentBlock.type == 'log'
@@ -59,7 +59,7 @@ if currentblock.type == leaf
   return true
 else
   return false
-`
+```
 
 ## Unlocks 
 * Level 5: Stone spade
