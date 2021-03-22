@@ -11,6 +11,9 @@ There are 8 skills in the game
 ***
 
 # Combat
+## Leveling
+Combat is leveled by damaging other entities. The more dangerous the entity, the more xp damaging that entity gives.
+
 ## Unlocks
 * Level 5: Stone sword
 * Level 10: Iron sword
@@ -20,25 +23,26 @@ There are 8 skills in the game
 
 ***
 
+# Excavation
+## Training
+Excavation is leveled by destroying blocks that are meant to be destroyed using a spade, for example: sand, dirt gravel etc. The amount of xp that each block gives can be customized in the config file.
+
+## Unlocks
+Leveling excavation can unlock different tools. Whenever a player interact with a block using a tool that he has not unlocked yet, the interact event is cancelled. This means the user can not use any locked tool in any way.
+* Level 5: Stone spade
+* Level 10: Iron spade
+* Level 15: Gold spade
+* Level 20: Diamond spade
+* Level 30: Netherite spade
+
+***
+
 # Fishing
 ## Leveling
 Fishing is leveled simply by caching fish using a fishing rod.
 
 ## Mechanics
 Whenever a player catches a fish, we add a random weight to the fish. The higher the player's fishing level, the higher the weight will be.
-
-***
-
-# Excavation
-## Training
-Woodcutting is trained by destroying any of the log blocks. The more rare the log is, the more xp destroying it gives.
-
-## Unlocks 
-* Level 5: Stone spade
-* Level 10: Iron spade
-* Level 15: Gold spade
-* Level 20: Diamond spade
-* Level 30: Netherite spade
 
 ***
 
